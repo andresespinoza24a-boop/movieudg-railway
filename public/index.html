@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieUDG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🎬 MovieUDG</h1>
+  <p>Catálogo de películas</p>
+</header>
+
+
+<section class="formulario">
+
+  <input type="hidden" id="peliculaId">
+
+  <input type="text" id="titulo" placeholder="Título">
+
+  <input type="text" id="genero" placeholder="Género">
+
+  <input type="text" id="anio" placeholder="Año">
+
+  <input type="text" id="imagen" placeholder="URL del poster">
+
+  <input type="text" id="trailer" placeholder="URL del trailer">
+
+  <button onclick="guardarPelicula()">Guardar película</button>
+
+</section>
+
+<section id="contenedorPeliculas" class="peliculas"></section>
+
+<footer>
+  <p>Conceptualización de servicios en la nube</p>
+  <p>Desarrollado por: Andres Antonio Espinoza Vazquez</p>
+  <p>Universidad de Guadalajara</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
